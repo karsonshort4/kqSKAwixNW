@@ -1,0 +1,12 @@
+import random
+
+def generate_random_sentences(n):
+    sentences = ["I love coding", "Life is beautiful", "Keep calm and write code", "The sky is clear today", 
+                 "Programming is my passion", "Coffee is my fuel", "Success is not final, failure is not fatal", 
+                 "Hard work pays off", "Dream big", "Stay positive"]
+
+    for _ in range(n):
+        idx = random.randint(0, len(sentences)-1)
+        print(sentences[idx])
+
+generate_random_sentences(15)
